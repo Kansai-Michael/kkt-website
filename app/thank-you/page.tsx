@@ -1,6 +1,6 @@
 import Link from "next/link";
 import AdsConversionEvent from "@/components/AdsConversionEvent";
-import GAConversionEvent from "@/components/GAConversionEvent";
+import GABookingEvent from "@/components/GABookingEvent";
 import IframeEscape from "@/components/IframeEscape";
 
 const HERO_IMG = "/images/hero2.jpg";
@@ -14,7 +14,7 @@ export const metadata = {
 export default function ThankYouPage() {
   return (
     <>
-      <GAConversionEvent event="generate_lead" />
+      <GABookingEvent />
       <AdsConversionEvent />
       <IframeEscape />
     <section

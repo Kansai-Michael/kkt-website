@@ -5,6 +5,7 @@ import { useRouter } from "next/navigation";
 
 import { fireAdsEnquiry } from "@/lib/adsConversion";
 import { getAttribution } from "@/lib/attribution";
+import { fireGaLead } from "@/lib/gaLead";
 
 const programs: Record<string, { label: string; timetableUrl: string }> = {
   cubs: {
@@ -92,11 +93,7 @@ export function ContactModalProvider({ children }: { children: React.ReactNode }
         throw new Error("Submission failed");
       }
 
-      // eslint-disable-next-line @typescript-eslint/no-explicit-any
-      const win = window as any;
-      if (typeof win.gtag === "function") {
-        win.gtag("event", "generate_lead", { program: selected || "general" });
-      }
+      fireGaLead({ program: selected || "general" });
       fireAdsEnquiry();
 
       const baseDest = selected ? programs[selected]?.timetableUrl : "/timetable";
