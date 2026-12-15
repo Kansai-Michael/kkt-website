@@ -137,7 +137,6 @@ All subfolders (jnr, little lions, teens, adults, others, sports karate training
 - Gold Coast (Upper Coomera): https://kansaikarategoldcoast.com.au
 - Sumner Park / Springfield / Moggill: https://www.kansaikarate.com.au
 - Willawong: https://kansaikaratewillawong.com.au
-- Clayfield: https://www.karateclayfield.com
 
 ## Analytics & Tracking
 
