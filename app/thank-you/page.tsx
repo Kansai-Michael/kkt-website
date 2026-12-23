@@ -1,4 +1,5 @@
 import Link from "next/link";
+import GrantTimetableAccess from "@/components/GrantTimetableAccess";
 import AdsConversionEvent from "@/components/AdsConversionEvent";
 import GABookingEvent from "@/components/GABookingEvent";
 import IframeEscape from "@/components/IframeEscape";
@@ -14,6 +15,7 @@ export const metadata = {
 export default function ThankYouPage() {
   return (
     <>
+      <GrantTimetableAccess />
       <GABookingEvent />
       <AdsConversionEvent />
       <IframeEscape />

@@ -1,5 +1,6 @@
 import Image from "next/image";
 import BookTrialButton from "@/components/BookTrialButton";
+import TimetableGate from "@/components/TimetableGate";
 
 const BADGE_IMG = "/images/logo.png";
 
@@ -64,7 +65,7 @@ export default function TimetablePage({
   moreInfo,
 }: TimetablePageProps) {
   return (
-    <>
+    <TimetableGate program={slug}>
       {/* Hero */}
       <section
         className="relative text-white py-14 px-4"
@@ -273,6 +274,6 @@ export default function TimetablePage({
           </section>
         </>
       )}
-    </>
+    </TimetableGate>
   );
 }

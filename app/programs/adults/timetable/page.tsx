@@ -3,7 +3,7 @@ import type { MoreInfoContent } from "@/components/TimetablePage";
 
 const BOOKING_URL = "https://app.kihonsoft.au/book/tarragindi-first-lesson";
 
-export const metadata = { title: "Adult Karate Class Timetable | Kansai Karate Tarragindi" };
+export const metadata = { title: "Adult Karate Class Timetable | Kansai Karate Tarragindi", robots: { index: false, follow: true } };
 
 const moreInfo: MoreInfoContent = {
   shineHeading: "This isn't your average \"workout\" class",

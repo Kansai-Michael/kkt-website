@@ -1,4 +1,5 @@
 import Link from "next/link";
+import GrantTimetableAccess from "@/components/GrantTimetableAccess";
 
 const HERO_IMG = "/images/hero2.jpg";
 
@@ -26,6 +27,8 @@ export const metadata = {
  */
 export default function LinkExpiredPage() {
   return (
+    <>
+      <GrantTimetableAccess />
     <section
       className="relative flex items-center justify-center text-white"
       style={{
@@ -80,5 +83,6 @@ export default function LinkExpiredPage() {
         </p>
       </div>
     </section>
+    </>
   );
 }

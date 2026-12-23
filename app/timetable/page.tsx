@@ -1,15 +1,18 @@
 import type { Metadata } from "next";
+import TimetableGate from "@/components/TimetableGate";
 
 export const metadata: Metadata = {
   title: "Class Timetable | Kansai Karate Tarragindi",
   description: "Class schedule for Kansai Karate Tarragindi. Monday, Tuesday and Thursday afternoons and evenings. View the timetable and book your spot.",
+  // Hidden from Google so searchers go through the enquiry popup first.
+  robots: { index: false, follow: true },
 };
 
 const BOOKING_URL = "https://app.kihonsoft.au/book/tarragindi-first-lesson";
 
 export default function TimetablePage() {
   return (
-    <>
+    <TimetableGate>
       <section className="bg-[#003087] text-white py-16 px-4">
         <div className="max-w-3xl mx-auto">
           <h1 className="text-4xl md:text-5xl font-bold mb-4">Class Timetable</h1>
@@ -76,6 +79,6 @@ export default function TimetablePage() {
           </div>
         </div>
       </section>
-    </>
+    </TimetableGate>
   );
 }
